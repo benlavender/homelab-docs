@@ -95,6 +95,7 @@
     - [GNU Stow](#gnu-stow)
     - [video4linux](#video4linux)
     - [ddcutil](#ddcutil-ddcci--monitor-control-command-set)
+    - [vulkan](#vulkan)
     - [rclone](#rclone)
     - [Exchange On-Premise](#exchange-on-premise)
     - [VMware and PowerCLI](#vmware-and-powercli)
@@ -3676,6 +3677,15 @@ ddcutil getvcp <VCP code>
 # Use --display <#> or --bus <#> or --sn <sn> to select displays.
 # Set a VCP feature value:
 ddcutil setvcp <VCP code> <value>
+```
+
+### vulkan:
+
+```bash
+# Print basic vulkan information including hardware configuration:
+vulkaninfo --summary
+# Print all vulkan information including hardware configuration:
+vulkaninfo --show-all
 ```
 
 ### rclone

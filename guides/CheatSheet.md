@@ -826,6 +826,12 @@ bootctl list
 bootctl kernel-identify <filename>
 ```
 ```bash
+# Install systemd-boot to the ESP partition with additional fallback files:
+bootctl install
+# Install systemd-boot to a specific ESP location with additional fallback files:
+bootctl install --esp-path=<dir>
+```
+```bash
 # Remove a boot loader entry and its associated files.
 # Warning: If no other entry is configured the system may not be bootable.
 bootctl unlink <id>

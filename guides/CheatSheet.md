@@ -2341,7 +2341,7 @@ firewall-cmd --policy <policy> --set-target <CONTINUE | ACCEPT | REJECT |DROP>
 firewall-cmd --get-services
 # Print information about a service:
 firewall-cmd --info-service=<service>
-# Print description of a service:
+# Print short name of a service:
 firewall-cmd --permanent --service=<service> --get-short
 # Print description of a service:
 firewall-cmd --permanent --service=<service> --get-description
